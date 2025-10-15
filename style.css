@@ -1,0 +1,174 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    background: #ffffff;
+    font-family: sans-serif;
+    }
+
+div.contain > h1{
+    text-align: center;
+    font-size:70px;
+    margin: 5px;
+}
+div.contain > small{
+    font-size: 25px;
+    font-weight: 400;
+    padding: 0px 20px;
+}
+.info{
+    text-align: center;
+    margin-bottom: 10px;    
+}
+
+.game{
+    height: 60vh;
+    width: 70vw;
+    background-color: ghostwhite;
+    border: solid 2px rgb(177, 176, 176);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.card{
+    align-content: center;
+    justify-items: center;
+}
+div.contain  label{
+    font-size: 16px;
+    font-weight: 500;
+}
+#colorWheel {
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 25px 0px rgba(0, 0, 0, 0.705);
+    border-radius: 50%;
+}
+#random{
+    height: 180px;
+    width: 180px;
+    background-color: black;
+    border-radius: 25px;
+    margin-bottom: 15px;
+    box-shadow: 0px 0px 25px 0px rgba(0, 0, 0, 0.705);
+}
+
+.complete{
+
+    height: 60vh;
+    width: 80%;
+    background-color: black; 
+    display: none;
+    position: fixed; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    padding: 20px;
+    background: white;
+    border: 2px solid #333;
+    border-radius: 25px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    z-index: 9999; 
+    justify-items: center;   
+}
+
+div.complete > h2{
+    font-size: 45px;
+    font-weight: 900;
+    margin: 0;
+    color: rgb(34, 0, 78);
+}
+
+div.complete > h1{
+    font-size: 60px;
+    font-weight: 700;
+    margin: 0;
+    background: linear-gradient( 90deg, #361fffe5 10% ,#ff00ea 80%, #e100ff 10%);
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+div.complete > p{
+    font-size: 20px;
+}
+
+div.complete > div.box{
+
+    height: 35%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin: 20px 0;
+}
+
+.box1 , .box2{
+    text-align: center;
+}
+
+#color1 , #color2{
+    height: 110px;
+    width: 110px;
+    background-color: black;
+    border-radius: 15px;
+}
+
+div.complete .btn {
+    height: 50px;
+    width: 50%; 
+}
+
+div.complete button {
+    height: 50px;
+    width: 100%;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: white;
+    background-image: linear-gradient( 135deg, #361fffe5 20% ,#ff00ea 60%, #e100ff 20%);
+    border: none ;
+    outline: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+div.complete label{
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media screen and (max-width: 600px) {
+    .game{
+        width: 100vw;
+    }
+    #random{
+        height: 120px;
+        width: 120px;
+    }
+    div.contain > h1{
+        font-size:40px;
+    }
+    div.contain  label{
+
+        font-size: 8px;
+    }
+    .complete{
+        height: 60vh;
+        width: 80%; 
+    }
+    div.complete > h2{
+        font-size: 35px;
+    }
+    div.complete > h1{
+        font-size: 40px;
+        font-weight: 900;
+        margin: 15px 0;
+    }
+    div.complete > p{
+        font-size: 15px;
+    }
+    div.complete > div.box{
+        margin: 80px 0 20px 0;
+    }
+}

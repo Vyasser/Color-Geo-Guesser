@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Geo-Guesser</title>
+  <script src="https://cdn.jsdelivr.net/npm/@jaames/iro@5"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="modal" class="complete">
+        <h2>Round Complete!</h2>
+        <h1 id="porsontag">0.00</h1>
+        <p id="porsontag2">Your accuracy percentage: 0.00%</p>
+        <div class="box">
+            <div class="box1">
+                <div id="color1" class="color1"></div>
+                <label for="color1">Target</label>
+            </div>
+            <div class="box2">
+                <div id="color2" class="color1"></div>
+                <label for="color2">Your Guess</label>
+            </div>
+        </div>
+        <div id="btn" class="btn">
+            <button>Next Round</button>
+        </div>
+        
+    </div>
+
+    <div class="contain">
+    
+        <h1 class="titre">Color Geo-Guesser</h1>
+        <div class="info">
+            <small id="score" class="score">Score: 0.00%</small>
+            <small>|</small>
+            <small id="round" class="round">Round: 0</small>
+        </div>
+    
+        <div class="game">
+            <div class="card">
+                <div id="random"></div>
+                <label for="random">Match this color by clicking on the color wheel</label>
+            </div>
+            <div class="card">
+                <div id="colorWheel"></div>
+                <label for="random">Click anywhere on the wheel to make your guess</label>
+            </div>
+        </div>
+    </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
